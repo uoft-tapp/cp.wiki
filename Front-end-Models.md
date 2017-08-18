@@ -1,5 +1,6 @@
 ## Offers Model
-```offers[offer.id] = {
+```
+offers[offer.id] = {
       applicant_id: offer.applicant_id,
       first_name: offer.applicant.first_name,
       last_name: offer.applicant.last_name,
