@@ -1,7 +1,7 @@
 ### DB data
 ```
 "offers": {
-  "fetching": int,                                     # count of currently active GET requests for this resource
+  "fetching": int,                                   # count of currently active GET requests for this resource
   "list": {  
     offerId: {                                       # offer.id
       applicant_id: offer.applicant_id,
