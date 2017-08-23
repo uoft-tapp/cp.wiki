@@ -21,13 +21,14 @@ HR-Admin cannot send contracts to applicants, this action should be deactivated.
 
 ### Status Levels
 **Status:** represents what state the contract is in 
+- unsent: the contract has not been sent to the applicant
 - withdrawn: Karen or HR-Admin deem the applicant is not applicable for the position
-- sent: the contract has been sent the the applicant
-- declined: the applicant has rejected/declined the offer
-- signed: the contract has been signed
+- pending: the contract has been sent to the applicant
+- rejected: the applicant has rejected/declined the offer
+- accepted: the contract has been signed
 
 **DDAH:** represents the state DDAH (The Declaration of Duties and Allocation of Hours) form 
-- approved: Karen has approved the form?
+- accepted: Karen has approved the form?
 - pending: Waiting for Karen's review
 - signed: Karen/HR-Admin? has signed off on the form
 (Further clarify with Karen what the different states of this form are)
