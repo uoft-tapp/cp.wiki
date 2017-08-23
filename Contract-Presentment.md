@@ -3,8 +3,8 @@
 
 **Actions**
 - [ ] login to view
-- [ ] send contracts
-- [ ] send nag emails (email in batch)
+- [x] send contracts
+- [x] send nag emails (email in batch)
 - [ ] modify sessional pay
 - [ ] withdraw applicant
 - [ ] update DDAH status and HRIS status
