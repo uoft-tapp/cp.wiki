@@ -7,7 +7,7 @@
 - [x] send nag emails (email in batch)
 - [ ] modify sessional pay
 - [ ] withdraw applicant
-- [ ] update DDAH status and HRIS status
+- [x] update DDAH status and HRIS status
 - [ ] print contract
 - [x] view student number, first/last name, email, position, hours
 - [ ] all or none display (should have option to view all the applicants)
