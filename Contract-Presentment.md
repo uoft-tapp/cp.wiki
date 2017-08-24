@@ -6,9 +6,9 @@
 - [x] send contracts
 - [x] send nag emails (email in batch)
 - [ ] modify sessional pay
-- [ ] withdraw applicant
+- [x] withdraw applicant
 - [x] update DDAH status and HRIS status
-- [ ] print contract
+- [x] print contract
 - [x] view student number, first/last name, email, position, hours
 - [ ] all or none display (should have option to view all the applicants)
 - [ ] ability to view offers from previous sessions
@@ -42,10 +42,10 @@ HR-Admin cannot send contracts to applicants, this action should be deactivated.
 **Users:** Hr-Admin Staff
 
 **Actions:**
-- login to view
-- view applicant information (first/last name, student number, email, the different statuses)
-- print contracts & office-only forms
-- filtering functionality
+- [ ] login to view
+- [x] view applicant information (first/last name, student number, email, the different statuses)
+- [x] print contracts & office-only forms
+- [x] filtering functionality
 
 **Restrictions:**
 - cannot modify/perform any actions
