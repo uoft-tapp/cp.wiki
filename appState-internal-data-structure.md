@@ -5,10 +5,10 @@
   "list": {  
     offerId: {                                # offer.id
       "applicant_id": int,                    # offer.applicant_id
-      "first_name": string                    # offer.applicant.first_name
-      "last_name": string                     # offer.applicant.last_name
-      "student_number": int                   # offer.applicant.student_number
-      "email": string                         # offer.applicant.email
+      "first_name": string,                   # offer.applicant.first_name
+      "last_name": string,                    # offer.applicant.last_name
+      "student_number": int,                  # offer.applicant.student_number
+      "email": string,                        # offer.applicant.email
       "contract_details": {
         "position": string,                   # offer.position
         "sessional_year": int,                # offer.session.year,
