@@ -13,7 +13,7 @@
 - [ ] all or none display (should have option to view all the applicants)
 - [ ] ability to view offers from previous sessions
 - [ ] search by student number functionality
-- [ ] ability to select all contracts to print by batch or email by batch
+- [x] ability to select all contracts to print by batch or email by batch
 - [x] filtering functionality
 
 **Restrictions**
